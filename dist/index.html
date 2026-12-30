@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Morph — mobile-first software for building information, design and real-time visualization." />
+    <meta name="theme-color" content="#f3f3ef" />
+    <title>Morph — Software for the built world</title>
+    <link rel="stylesheet" href="design-system.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <div data-component="components/site-header.html"></div>
+
+      <main>
+        <section class="hero section-pad" aria-labelledby="hero-title">
+          <div class="hero-copy reveal">
+            <div class="eyebrow-row">
+              <span class="eyebrow"><span class="status-dot"></span>Production software</span>
+              <span class="eyebrow-muted">Mobile, by default</span>
+            </div>
+            <h1 id="hero-title">Build the world<br /><em>before it exists.</em></h1>
+            <p class="hero-intro">Morph makes the built world legible — from the first line of a model to the final light in a scene.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#products">Explore the products</a>
+              <a class="button button-quiet" href="#platform">How it works</a>
+            </div>
+            <div class="hero-note">
+              <span class="rule"></span>
+              <span>Two focused tools. One continuous design loop.</span>
+            </div>
+          </div>
+
+        </section>
+
+        <section class="signal-band" aria-label="Product summary">
+          <div class="signal-band-inner">
+            <span>Building information</span><i></i><span>Real-time visualization</span><i></i><span>Full mobile editor</span><i></i><span>One connected workspace</span>
+          </div>
+        </section>
+
+        <div data-component="components/landing-product-video.html"></div>
+
+        <section id="platform" class="platform section-pad">
+          <div class="section-intro reveal">
+            <div class="section-kicker"><span>02</span><span>The platform</span></div>
+            <div>
+              <h2>One loop, from shape to decision.</h2>
+              <p>The work stays close to the thing being designed. No handoff between a rough idea and a useful answer.</p>
+            </div>
+          </div>
+
+          <div class="platform-workbench reveal">
+            <div class="workbench-nav" role="tablist" aria-label="Platform capabilities">
+              <button class="workbench-tab is-active" role="tab" aria-selected="true" aria-controls="capability-panel" data-capability="model"><span>01</span><strong>Model</strong><em>Shape the information</em></button>
+              <button class="workbench-tab" role="tab" aria-selected="false" aria-controls="capability-panel" data-capability="visualize"><span>02</span><strong>Visualize</strong><em>Make it tangible</em></button>
+              <button class="workbench-tab" role="tab" aria-selected="false" aria-controls="capability-panel" data-capability="decide"><span>03</span><strong>Decide</strong><em>Move the work forward</em></button>
+            </div>
+            <div id="capability-panel" class="capability-panel" role="tabpanel" tabindex="0">
+              <div class="capability-copy">
+                <span class="capability-label">Current focus / <span data-capability-label>Model</span></span>
+                <h3 data-capability-title>Make the building understandable.</h3>
+                <p data-capability-description>Kanso keeps geometry, data and documentation in one place, so every element carries enough context to be useful.</p>
+                <ul class="capability-list" data-capability-list>
+                  <li>Native mobile modeling</li><li>Structured building information</li><li>Direct, editable geometry</li>
+                </ul>
+              </div>
+              <div class="capability-visual" data-capability-visual="model" aria-hidden="true">
+                <div class="visual-coordinate">MODEL SPACE <span>01.04.26</span></div>
+                <div class="visual-mesh"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="visual-measure measure-one">4.20 m</div><div class="visual-measure measure-two">3.60 m</div>
+                <div class="visual-panel"><span>WALL / EXT-04</span><strong>Concrete / smooth</strong><span>Thickness&nbsp;&nbsp; 220 mm</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="approach" class="approach section-pad">
+          <div class="approach-grid">
+            <div class="approach-lead reveal">
+              <div class="section-kicker"><span>03</span><span>Our approach</span></div>
+              <h2>Less interface.<br /><em>More intent.</em></h2>
+              <p>Professional tools should feel deep without feeling distant. Morph is designed for the moments when the best idea is still in your hand.</p>
+              <a class="inline-link" href="#contact">Why Morph <span>↗</span></a>
+            </div>
+            <div class="principles reveal reveal-delay">
+              <div class="principle"><span class="principle-index">A</span><div><h3>Clarity is a feature.</h3><p>Every control earns its place. The work stays visible, legible and close.</p></div></div>
+              <div class="principle"><span class="principle-index">B</span><div><h3>Mobile is the medium.</h3><p>Not a reduced version of desktop — a more direct way to think, check and communicate.</p></div></div>
+              <div class="principle"><span class="principle-index">C</span><div><h3>Details carry the whole.</h3><p>Information, light and material are not decoration. They are part of the decision.</p></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-section section-pad reveal">
+          <div class="contact-panel">
+            <div class="contact-copy"><span class="eyebrow"><span class="status-dot"></span>Early conversations</span><h2>Make the next<br /><em>place possible.</em></h2><p>Tell us what you are building, and we will show you where Kanso and Lumen can take it.</p></div>
+            <button class="button button-light" data-open-contact>Start a conversation</button>
+          </div>
+        </section>
+      </main>
+
+      <div data-component="components/site-footer.html"></div>
+    </div>
+
+    <div class="modal-backdrop" data-modal-backdrop hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-close-modal aria-label="Close dialog">×</button>
+        <div class="modal-product" data-product-modal hidden>
+          <span class="eyebrow" data-modal-eyebrow><span class="status-dot"></span>Product detail</span>
+          <h2 id="modal-title" data-modal-title>Kanso</h2>
+          <p data-modal-description></p>
+          <div class="modal-specs" data-modal-specs></div>
+          <button class="button button-dark" data-open-contact>Talk about this product</button>
+        </div>
+        <div class="modal-contact" data-contact-modal hidden>
+          <span class="eyebrow"><span class="status-dot"></span>Start a conversation</span>
+          <h2>Let’s make it concrete.</h2>
+          <p>Share a little context and we will follow up with the right next step.</p>
+          <form class="contact-form" data-contact-form>
+            <label><span>Name</span><input name="name" type="text" placeholder="Your name" required /></label>
+            <label><span>Work email</span><input name="email" type="email" placeholder="you@company.com" required /></label>
+            <label class="form-full"><span>What are you working on?</span><textarea name="message" rows="4" placeholder="A project, a team, a question..." required></textarea></label>
+            <button class="button button-dark form-full" type="submit">Send an introduction</button>
+          </form>
+          <p class="form-success" data-form-success hidden>Thanks — your introduction is ready. We will be in touch.</p>
+        </div>
+      </section>
+    </div>
+
+    <script src="component-loader.js"></script><script src="script.js"></script>
+  </body>
+</html>
